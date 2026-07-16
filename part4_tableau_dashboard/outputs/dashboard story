@@ -1,0 +1,46 @@
+# Dashboard Story
+
+## Executive Summary
+
+The dashboard provides an overview of sales performance, profitability, regional performance, and product profitability.
+
+## What is Performing Well
+
+- South region has the highest sales.
+- Top products generate high profit.
+- Sales remain stable overall.
+
+## What is Underperforming
+
+- East region has comparatively lower sales.
+- Some products contribute less profit.
+
+## Risks
+
+- Sales fluctuate across months.
+- Dependence on a few products may increase business risk.
+
+## Opportunities
+
+- Improve low-performing regions.
+- Expand successful product lines.
+- Increase focus on profitable categories.
+
+## Recommended Business Actions
+
+- Invest in top-performing products.
+- Improve regional marketing.
+- Monitor monthly sales trends.
+- Increase profitability through better pricing strategies.
+
+## Dashboard Limitations
+
+- Limited to available dataset.
+- External market factors are not included.
+
+## Suggested Next Analysis
+
+- Customer lifetime value
+- Discount impact analysis
+- Return rate analysis
+- Shipping performance
